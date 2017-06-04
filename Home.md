@@ -1,1 +1,3 @@
-Welcome to the ip65 wiki!
+### Apps
+
+[[Telnet65]]

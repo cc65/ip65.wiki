@@ -1,10 +1,19 @@
-# Telnet65
-
 Telnet65 is a Telnet client with a VT100 terminal emulation. The network part is based on IP65 and the terminal part is based on [CaTer](http://www.opppf.de/Cater/).
 
-Telnet65 is currently available for the C64 and for the enhanced Apple //e.
+It is currently available for the C64 and for the enhanced Apple //e.
 
-## C64
+Telnet65 doesn't doesn't support a static IP configuration so a DHCP server is obligatory.
+
+Modern remote systems presume a terminal to support the UTF-8 character encoding. On POSIX systems you can check that with `locale`. However - just like the original VT100 terminal - Telnet65 doesn't know anything about UTF-8. Therefore you should make your remote programs aware that they mustn't send UTF-8 but stick to classic 7-bit ASCII by setting the environment variable `LANG` to `C`.
+
+If you're using _Bash_ you can have that done automatically by adding to `.profile` the following lines:
+```
+if [ "$TERM" = "vt100" ]; then
+    export LANG=C
+fi
+```
+
+### C64
 
 The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.
 
@@ -14,16 +23,20 @@ You need to check out [CaTer Docu - Keyboard](http://www.opppf.de/Cater/doku.htm
 
 The key combination `C=`+`Q` quits the current Telnet session.
 
-## Enhanced Apple //e
+### Enhanced Apple //e
 
-The Apple // version of Telnet65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://www.a2retrosystems.com:80/products.htm), the [Uthernet II](http://www.a2retrosystems.com/products.htm) and the [LANceGS](https://web.archive.org/web/20031208142752/http://lancegs.a2central.com:80/) Ethernet cards. It does **not** support the VT100 character attributes **bold** or **underline**. So you i.e. aren't able to see which files you have selected for a multi-file operation in Midnight Commander.
+The Apple //e version of Telnet65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://www.a2retrosystems.com:80/products.htm), the [Uthernet II](http://www.a2retrosystems.com/products.htm) and the [LANceGS](https://web.archive.org/web/20031208142752/http://lancegs.a2central.com:80/) Ethernet cards. It doesn't support the VT100 character attributes _bold_ or _underline_. So you i.e. aren't able to see which files you have selected for a multi-file operation in Midnight Commander.
 
-The four Apple // cursor keys generate the same codes as the key combinations `Ctrl`+`H`, `Ctrl`+`J`, `Ctrl`+`K` and `Ctrl`+`U`. Therefore entering those key combinations doesn't send them to the Telnet server but instead sends the four VT100 cursor movement codes. However you can send the key combinations in question to the Telnet server by entering them while holding down the `Open Apple` key.
+Telnet65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can change the fourth byte of the Telnet65 binary to match your Ethernet card slot.
+
+The four Apple //e cursor keys generate the same codes as the key combinations `Ctrl`+`H`, `Ctrl`+`J`, `Ctrl`+`K` and `Ctrl`+`U`. Therefore entering those key combinations doesn't send them to the Telnet server but instead sends the four VT100 cursor movement codes. However you can send the key combinations in question to the Telnet server by entering them while holding down the `Open Apple` key.
 
 The key combination `Open Apple`+`Q` quits the current Telnet session.
 
-## Midnight Commander
+### Midnight Commander
 
-Use `ESC`+`1` to `ESC`+`0` as alternative to the ten F-keys. Press `ESC` twice to "escape". Use `Ctrl`+`T` to toggle the selection in multi-file operations.
+The hints below are by no means specific to Telnet65. They are rather just some useful general Midnight Commander info.
+
+Use `ESC`+`1` to `ESC`+`0` as alternative to the ten F-keys. Press `ESC` twice to "escape". Use `Ctrl`+`T` to toggle the selection for multi-file operations.
 
 On the C64 can start Midnight Commander with the option `-c` to force the usage of colors.

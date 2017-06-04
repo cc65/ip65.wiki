@@ -2,7 +2,7 @@ Telnet65 is a Telnet client with a VT100 terminal emulation. The network part is
 
 It is currently available for the C64 and for the enhanced Apple //e.
 
-Telnet65 doesn't doesn't support a static IP configuration so a DHCP server is obligatory.
+Telnet65 doesn't support a static IP configuration so a DHCP server is obligatory.
 
 Modern remote systems presume a terminal to support the UTF-8 character encoding. On POSIX systems you can check that with `locale`. However - just like the original VT100 terminal - Telnet65 doesn't know anything about UTF-8. Therefore you should make your remote programs aware that they mustn't send UTF-8 but stick to classic 7-bit ASCII by setting the environment variable `LANG` to `C`.
 
@@ -35,8 +35,8 @@ The key combination `Open Apple`+`Q` quits the current Telnet session.
 
 ### Midnight Commander
 
-The hints below are by no means specific to Telnet65. They are rather just some useful general Midnight Commander info.
+The hints below are by no means specific to Telnet65. They are rather just some useful general Midnight Commander usage info.
 
 Use `ESC`+`1` to `ESC`+`0` as alternative to the ten F-keys. Press `ESC` twice to "escape". Use `Ctrl`+`T` to toggle the selection for multi-file operations.
 
-On the C64 can start Midnight Commander with the option `-c` to force the usage of colors.
+On the C64 you can start Midnight Commander with the option `-c` to force the usage of colors although the original VT100 terminal doesn't support colors.

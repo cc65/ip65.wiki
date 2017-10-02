@@ -13,6 +13,16 @@ if [ "$TERM" = "vt100" ]; then
 fi
 ```
 
+### Atari
+
+The Atari version of Telnet65 supports the [DragonCart](http://www.atari8ethernet.com) ethernet interface and requires an 8-bit Atari with at least 32KB.
+
+The Atari version uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://lotharek.pl/product.php?pid=82)) are supported.
+
+The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
+
+The key combination `OPTION`+`Q` quits the current Telnet session.
+
 ### C64
 
 The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.

@@ -15,7 +15,7 @@ fi
 
 ### Atari
 
-The Atari version of Telnet65 supports the [DragonCart](http://www.atari8ethernet.com) ethernet interface and requires an 8-bit Atari with at least 32KB.
+The Atari version of Telnet65 supports the [DragonCart](http://www.atari8ethernet.com) Ethernet interface and requires an 8-bit Atari with at least 32KB.
 
 The Atari version uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://lotharek.pl/product.php?pid=82)) are supported.
 

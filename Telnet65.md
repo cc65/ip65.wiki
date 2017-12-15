@@ -13,16 +13,6 @@ if [ "$TERM" = "vt100" ]; then
 fi
 ```
 
-### Atari
-
-The Atari version of Telnet65 supports the [DragonCart](http://www.atari8ethernet.com) Ethernet interface and requires an 8-bit Atari with at least 32KB.
-
-The Atari version uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://lotharek.pl/product.php?pid=82)) are supported.
-
-The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
-
-The key combination `OPTION`+`Q` quits the current Telnet session.
-
 ### C64
 
 The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.
@@ -42,6 +32,16 @@ Telnet65 presumes the Ethernet card to reside in slot 3. If however your Etherne
 The four Apple //e cursor keys generate the same codes as the key combinations `Ctrl`+`H`, `Ctrl`+`J`, `Ctrl`+`K` and `Ctrl`+`U`. Therefore entering those key combinations doesn't send them to the Telnet server but instead sends the four VT100 cursor movement codes. However you can send the key combinations in question to the Telnet server by entering them while holding down the `Open Apple` key.
 
 The key combination `Open Apple`+`Q` quits the current Telnet session.
+
+### Atari
+
+The Atari version of Telnet65 supports the [DragonCart](http://www.atari8ethernet.com) Ethernet interface and requires an 8-bit Atari with at least 32KB.
+
+The Atari version uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://lotharek.pl/product.php?pid=82)) are supported.
+
+The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
+
+The key combination `OPTION`+`Q` quits the current Telnet session.
 
 ### Midnight Commander
 

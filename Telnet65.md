@@ -25,7 +25,7 @@ The key combination `C=`+`Q` quits the current Telnet session.
 
 ### Enhanced Apple //e
 
-The Apple //e version of Telnet65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://www.a2retrosystems.com:80/products.htm), the [Uthernet II](http://www.a2retrosystems.com/products.htm) and the [LANceGS](https://web.archive.org/web/20031208142752/http://lancegs.a2central.com:80/) Ethernet cards. It doesn't support the VT100 character attributes _bold_ or _underline_. So you i.e. aren't able to see which files you have selected for a multi-file operation in Midnight Commander.
+The Apple //e version of Telnet65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://www.a2retrosystems.com:80/products.htm), the [Uthernet II](http://www.a2retrosystems.com/products.htm) and the [LANceGS](https://web.archive.org/web/20031208142752/http://lancegs.a2central.com:80/) Ethernet cards. It doesn't support the VT100 character attributes _bold_ or _underline_. So you e.g. aren't able to see which files you have selected for a multi-file operation in Midnight Commander.
 
 Telnet65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can change the fourth byte of the Telnet65 binary to match your Ethernet card slot.
 

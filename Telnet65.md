@@ -1,6 +1,6 @@
 Telnet65 is a Telnet client with a VT100 terminal emulation. The network part is based on IP65 and the terminal part is based on [CaTer](http://www.opppf.de/Cater/).
 
-It is currently available for the C64 and for the enhanced Apple //e.
+It is currently available for the C64, the enhanced Apple //e and the Atari.
 
 Telnet65 doesn't support a static IP configuration so a DHCP server is obligatory.
 

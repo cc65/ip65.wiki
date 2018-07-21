@@ -21,7 +21,7 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](http://cc
     - **atrdragon.lib** - Dragon Cart (default base addr: $d500)
 
   - VIC20
-    - **vic20rrnet.lib** - RR-Net or clone (default base addr: $980x)
+    - **vic20rrnet.lib** - RR-Net (or clone) (default base addr: $980x)
 
 There are no pre-built libraries for asm programs. The core libraries are built with `make` in the [ip65 directory](https://github.com/cc65/ip65/tree/master/ip65). The driver libraries are built with `make` in the [drivers directory](https://github.com/cc65/ip65/tree/master/drivers).
 

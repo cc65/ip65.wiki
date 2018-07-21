@@ -4,7 +4,7 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](http://cc
   - **ip65.lib** - Minimal IP stack with UDP only
   - **ip65_tcp.lib** - Full featured TCP/IP stack
 
-- The **driver** library, which is specific for the target and the Ethernet hardware:
+- The **driver** library, which is specific for the target system and the Ethernet hardware:
   - C64
     - **c64rrnet.lib** - RR-Net (or clone) (default base addr: $de0x)
     - **c64eth64.lib** - ETH64 (default base addr: $de0x)

@@ -18,4 +18,6 @@ The TCP/IP APIs to be used by C programs are detailed in the [IP65 header file](
 
 To understand how to use the TCP/IP APIs look at the bare-bones [UDP program](https://github.com/cc65/ip65/blob/master/test/udp.c) and bare-bones [TCP program](https://github.com/cc65/ip65/blob/master/test/tcp.c). To see them in action use the [peer program](https://github.com/cc65/ip65/blob/master/test/peer.c).
 
+For a simple yet complete TCP/IP program look at the [Date65](https://github.com/cc65/ip65/blob/master/apps/date65.c) source code.
+
 For a more complex TCP/IP program look at the [HttpFileServer65](https://github.com/cc65/ip65/blob/master/apps/hfs65.c) source code.

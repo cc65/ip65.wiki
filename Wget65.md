@@ -31,7 +31,7 @@ Files created by Wget65 are always BIN files with a start address of $0000. If y
 
 Wget65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can create a file named **ETHERNET.SLOT**. Only the first byte of that file is relevant. This byte can either represent your Ethernet card slot as binary value (e.g. $04 for slot 4), as ASCII digit (e.g. $34 for slot 4) or as Apple TEXT digit (e.g. $B4 for slot 4).
 
-Wget65 finds it's own files regardless of the current ProDOS PREFIX.
+Wget65 finds **ETHERNET.SLOT** and the input line history files regardless of the current ProDOS PREFIX.
 
 Beside saving the downloaded content as ProDOS file Wget65 can as well save the content directly to a disk bypassing the ProDOS file system. This is useful if the downloaded content is a disk image. In order to download directly to a disk a Wget65-specific drive specifier with the following format has to be used instead of a file name: `!Sx,Dy` with **x** being the slot (from 1 to 7) and **y** being the drive (1 or 2).
 

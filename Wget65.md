@@ -1,0 +1,42 @@
+Wget65 is a program to retrieve content from web servers and save it locally. It doesn't support downloading via FTP or HTTPS, only via HTTP.
+
+It is currently available for the enhanced Apple //e.
+
+Wget65 doesn't support a static IP configuration so a DHCP server is obligatory.
+
+The user interface is primarily made up of two input lines for the URL of the content to download and the file name to save that content as. Those input lines provide the two main features of modern shell command lines: Persistent history and dynamic auto-complete.
+
+| Key    | Function                       |
+|--------|--------------------------------|
+| Left   | Move cursor one char left      |
+| Right  | Move cursor one char right     |
+| Ctrl+A | Move cursor to start of line   |
+| Ctrl+E | Move cursor to end of line     |
+| Delete | Delete char left of cursor     |
+| Ctrl+D | Delete char under cursor       |
+| Up     | Move to previous history entry |
+| Down   | Move to next history entry     |
+| Tab    | Move to next auto-complete     |
+| Esc    | Quit from auto-complete        |
+
+The key combination `Ctrl`+`C` quits Wget65 at any point.
+
+### Enhanced Apple //e
+
+The Apple //e version of Wget65 supports the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet card.
+
+The file **WGET65** is the actual program. It is intended to be run from BASIC.SYSTEM and returns directly to BASIC. The file **WGET65.SYSTEM** is intended to be run from a ProDOS selector without the need for BASIC.SYSTEM and returns to the selector (after an additional key press).
+
+Files created by Wget65 are always BIN files with a start address of $0000. If you need something different you can create the desired file with BASIC.SYSTEM before running Wget65 and then have Wget65 overwrite the content of that file. E.g. a SYS file can be created with something like `CREATE MYPROGRAM,TSYS` or a BIN file with a start address of $2000 can be created with something like `BSAVE MYPICTURE,A$2000,L0`.
+
+Wget65 finds it's own files regardless of the current ProDOS PREFIX.
+
+Beside saving the downloaded content as ProDOS file Wget65 can as well save the content directly to a disk bypassing the ProDOS file system. This is useful if the downloaded content is a disk image. In order to download directly to a disk a Wget65-specific drive specifier with the following format has to be used instead of a file name: `!Sx,Dy` with **x** being the slot (from 1 to 7) and **y** being the drive (1 or 2).
+
+When downloading a disk image file directly to a disk Wget65 needs to use the correct sector order. If Wget65 finds the URL to end with **.PO** it assumes the file to have _ProDOS Sector Order_. Otherwise Wget65 decides based on the target disk: For downloads to a 140kB disk it assumes _DOS 3.3 Sector Order_ and for downloads to a disk with any other size it assumes _ProDOS Sector Order_.
+
+When downloading a disk image file directly to a disk the user needs to make sure to select the correct slot and drive - Wget65 will e.g. happily download some 140kB game disk image file to the primary 32MB system hard disk! In order to help the user to avoid such a situation Wget65 checks, if the target disk contains a ProDOS file system. If it does then the user is asked to confirm that he wants to clobber the ProDOS volume in question.
+
+The file name auto-complete starts with a proposal derived from the URL (if that was possible). Then follow the files and sub-directories present in the current directory. If a **/** is entered then the next auto-complete lists the files in that directory. If a **/** is entered as first character then the auto-complete lists all ProDOS volumes. With a **!** as first character all drive specifiers with a (formatted) disk are listed.
+
+**WGET65.SYSTEM** supports the ProDOS startup file protocol. If a startup file name is provided it is interpreted as URL and the input line for the URL is skipped. However, URLs passed to Wget65 that way are limited to 127 characters.

@@ -4,7 +4,7 @@ It is currently available for the C64, the enhanced Apple //e and the Atari.
 
 Date65 doesn't support a static IP configuration so a DHCP server is obligatory.
 
-It shows the current time for the CET (UTC +1) time zone. If you want to use Date65 regularily you may want to adjust it to your local time zone. To do so you need to modify the Date65 source code (see https://github.com/cc65/ip65/blob/master/apps/date65.c#L1-L10) and rebuild the program. See the [Makefile](https://github.com/cc65/ip65/blob/master/apps/Makefile) for details. The same goes for connecting to an NTP server different from pool.ntp.org or reducing the verbosity.
+It shows the current time for the CET (UTC +1) time zone. If you want to use Date65 regularily you may want to adjust it to your local time zone. To do so you need to modify the Date65 source code (see https://github.com/cc65/ip65/blob/master/apps/date65.c#L1-L10) and rebuild the program. See the [Makefile](https://github.com/cc65/ip65/blob/master/apps/Makefile) for details. The same goes for connecting to an NTP server different from _pool.ntp.org_ or reducing the verbosity.
 
 ### C64
 

@@ -37,7 +37,7 @@ Beside saving the downloaded content as ProDOS file Wget65 can as well save the 
 
 When downloading a disk image file directly to a disk Wget65 needs to use the correct sector order. If Wget65 finds the URL to end with **.PO** it assumes the file to have _ProDOS Sector Order_. Otherwise Wget65 decides based on the target disk: For downloads to a 140kB disk it assumes _DOS 3.3 Sector Order_ and for downloads to a disk with any other size it assumes _ProDOS Sector Order_.
 
-When downloading a disk image file directly to a disk you to make sure to select the correct slot and drive - Wget65 will e.g. happily download some 140kB game disk image file to your primary 32MB system hard disk! In order to help you to avoid such a situation Wget65 checks, if the target disk contains a ProDOS file system. If it does, then you're asked to confirm that you wants to clobber the ProDOS volume in question.
+When downloading a disk image file directly to a disk you have to make sure to select the correct slot and drive - Wget65 will e.g. happily download some 140kB game disk image file to your primary 32MB system hard disk! In order to help you to avoid such a situation Wget65 checks, if the target disk contains a ProDOS file system. If it does, then you're asked to confirm that you wants to clobber the ProDOS volume in question.
 
 The file name auto-complete starts with a proposal derived from the URL (if that was possible). Then follow the files and sub-directories present in the current directory. If a **/** is entered then the next auto-complete lists the files in that directory. If a **/** is entered as first character then the auto-complete lists all ProDOS volumes. With a **!** as first character all drives with a (formatted) disk are listed.
 

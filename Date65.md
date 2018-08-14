@@ -22,4 +22,4 @@ If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock
 
 ### Atari
 
-The Atari version of Date65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface and requires an 8-bit Atari with at least 32KB.
+The Atari version of Date65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface.

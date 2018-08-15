@@ -7,3 +7,5 @@
 #### [[Telnet65]]
 
 #### [[Wget65]]
+
+All ready-to-run TCP/IP programs are contained in the respective [target system .zip files](https://github.com/cc65/ip65/releases).

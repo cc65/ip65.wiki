@@ -10,6 +10,8 @@ It shows the current time for the _CET (UTC +1)_ time zone. If you want to use D
 
 The C64 version of Date65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts.
 
+Date65 sets the CIA1 Time Of Day (TOD) clock to the time displayed.
+
 ### Enhanced Apple //e
 
 The Apple //e version of Date65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://a2retrosystems.com/products.htm), the [LANceGS](https://web.archive.org/web/20010331001718/http://lancegs.a2central.com:80/) and the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet cards.

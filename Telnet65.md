@@ -35,7 +35,7 @@ The key combination `Open Apple`+`Q` quits the current Telnet session.
 
 ### Atari
 
-The Atari version of Telnet65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://lotharek.pl/product.php?pid=82)) are supported.
+The Atari version of Telnet65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
 
 The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
 

@@ -27,7 +27,7 @@ Wget65 can not only be used for downloading files from web servers on the Intern
 
 - Linux: `cd` to the directory containing the file(s) you want to transfer and enter `python -m SimpleHTTPServer` or `python3 -m http.server` depending on the Python version you want to use.
 
-Let's presume the IP address of your Windows/Linux machine is *192.168.0.10* and the file you want to transfer is named *test*. So start Wget65 and enter for the URL `192.168.0.10/test` (Windows) or `192.168.0.10:8000/test` (Linux). Wget65 is especially well suited for transferring the same file over and over again (e.g. as part of some cross development process) as you just hit `Up`, `Enter`, `Up`, `Enter` to repeat the last transfer.
+Let's presume the IP address of your Windows/Linux machine is *192.168.0.10* and the file you want to transfer is named *test*. So start Wget65 and enter for the URL `192.168.0.10/test` (Windows) or `192.168.0.10:8000/test` (Linux). Wget65 is especially well suited for transferring the same file over and over again (e.g. as part of some cross development process) as you just hit *Up*, *Enter*, *Up*, *Enter* to repeat the last transfer.
 
 ### Enhanced Apple //e
 

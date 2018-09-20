@@ -1,4 +1,4 @@
-Telnet65 is a Telnet client with a VT100 terminal emulation. The network part is based on IP65 and the terminal part is based on [CaTer](http://www.opppf.de/Cater/).
+Telnet65 is a Telnet client with a VT100 terminal emulation. The network part is based on IP65 and the terminal part is based on [CaTer](https://www.opppf.de/Cater/).
 
 It is currently available for the C64, the enhanced Apple //e and the Atari.
 
@@ -15,11 +15,11 @@ fi
 
 ### C64
 
-The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.
+The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.
 
-Telnet65 makes use of the C64 color capabilities in two ways. Please read the [CaTer Docu - ESC Sequences](http://www.opppf.de/Cater/doku.html#esc) section _Select Graphic Rendition (SGR)_ to understand them.
+Telnet65 makes use of the C64 color capabilities in two ways. Please read the [CaTer Docu - ESC Sequences](https://www.opppf.de/Cater/doku.html#esc) section _Select Graphic Rendition (SGR)_ to understand them.
 
-You need to check out [CaTer Docu - Keyboard](http://www.opppf.de/Cater/doku.html#kbd) in order to know the mapping of C64 keys to VT100 keys. The eight C64 F-keys are mapped as well, but as the original VT100 terminal has only four F-keys the the rest of the C64 F-keys are not recognized by most remote programs.
+You need to check out [CaTer Docu - Keyboard](https://www.opppf.de/Cater/doku.html#kbd) in order to know the mapping of C64 keys to VT100 keys. The eight C64 F-keys are mapped as well, but as the original VT100 terminal has only four F-keys the the rest of the C64 F-keys are not recognized by most remote programs.
 
 The key combination `C=`+`Q` quits the current Telnet session.
 
@@ -35,7 +35,7 @@ The key combination `Open Apple`+`Q` quits the current Telnet session.
 
 ### Atari
 
-The Atari version of Telnet65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
+The Atari version of Telnet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
 
 The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
 

@@ -1,4 +1,4 @@
-The TCP/IP library to be used by 6502 asm programmers using the [ca65](http://cc65.github.io/doc/ca65.html) macro assembler comes in **two** parts:
+The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://cc65.github.io/doc/ca65.html) macro assembler comes in **two** parts:
 
 - The **core** library, which comes in two variants:
   - **ip65.lib** - Minimal IP stack with UDP only
@@ -27,4 +27,4 @@ There are no pre-built libraries for asm programs. The core libraries are built 
 
 Make sure to first link the core library and then the driver library, otherwise there will be link errors.
 
-The classic [IP65 main page](http://cc65.github.io/ip65/) contains general information including a link to the (outdated) [IP65 technical reference](http://cc65.github.io/ip65/doc/ref_frames.html). Additionally it may be of use to look at the programs in the [test directory](https://github.com/cc65/ip65/tree/master/test).
+The classic [IP65 main page](https://cc65.github.io/ip65/) contains general information including a link to the (outdated) [IP65 technical reference](https://cc65.github.io/ip65/ref_frames.html). Additionally it may be of use to look at the programs in the [test directory](https://github.com/cc65/ip65/tree/master/test).

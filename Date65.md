@@ -8,7 +8,7 @@ It shows the current time for the _CET (UTC +1)_ time zone. If you want to use D
 
 ### C64
 
-The C64 version of Date65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](http://www.ide64.org/eth64.html) Ethernet carts.
+The C64 version of Date65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts.
 
 Date65 sets the CIA1 Time Of Day (TOD) clock to the time displayed.
 
@@ -24,4 +24,4 @@ If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock
 
 ### Atari
 
-The Atari version of Date65 supports the [Dragon Cart](http://www.atari8ethernet.com) Ethernet interface.
+The Atari version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.

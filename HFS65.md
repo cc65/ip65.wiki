@@ -20,6 +20,8 @@ The C64 version of HFS65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net)
 
 Direct file URLs take the form `http://<HFS65 IP Address>/<Device Number>/<File Name>`. So with HFS65 running on a mchine with the IP address _192.168.0.10_ the file _MYFILE_ on the disk drive with the device number _8_ has the URL `http://192.168.0.10/8/myfile`.
 
+The `RUN/STOP` key quits HFS65.
+
 ### Enhanced Apple //e
 
 The Apple //e version of HFS65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://a2retrosystems.com/products.htm), the [LANceGS](https://web.archive.org/web/20010331001718/http://lancegs.a2central.com:80/) and the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet cards.
@@ -31,3 +33,5 @@ HFS65 presumes the Ethernet card to reside in slot 3. If however your Ethernet c
 Direct file URLs take the form `http://<HFS65 IP Address>/<Volume Name>/<Directory Name>/<File Name>`. So with HFS65 running on a mchine with the IP address _192.168.0.10_ the file _MYFILE_ in the directory _MYDIR_ on the disk drive with the volume name _MYVOL_ has the URL `http://192.168.0.10/myvol/mydir/myfile`. So the URLs could as well be described as `http://<HFS65 IP Address><Absolute Path Name>`.
 
 Beside allowing to download any file, HFS65 allows to download any volume as disk image in the `.PO` format. Either use the URL `http://<HFS65 IP Address>/` and select the respective `.PO` image link from the list or use the direct image URL `http://<HFS65 IP Address>/<Volume Name>.PO`.
+
+The `ESC` key quits HFS65.

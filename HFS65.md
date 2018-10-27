@@ -12,6 +12,8 @@ However, it isn't necessary to use that navigation to download a file. Rather th
 
 Those intuitive direct file URLs allow the web browser to be easily replaced by tools like [Wget](https://en.wikipedia.org/wiki/Wget) or [cURL](https://en.wikipedia.org/wiki/CURL). This way, file transfers can become part of automated processes.
 
+Note: To transfer files in the opposite direction you may use [[Wget65]].
+
 ### C64
 
 The C64 version of HFS65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts.

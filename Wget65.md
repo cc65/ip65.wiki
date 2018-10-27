@@ -29,6 +29,8 @@ Wget65 can not only be used for downloading files from web servers on the Intern
 
 Let's presume the IP address of your Windows/Linux machine is *192.168.0.10* and the file you want to transfer is named *test*. So start Wget65 and enter for the URL `192.168.0.10/test` (Windows) or `192.168.0.10:8000/test` (Linux). Wget65 is especially well suited for transferring the same file over and over again (e.g. as part of some cross development process) as you just hit **Up**, **Enter**, **Up**, **Enter** to repeat the last transfer. The video [Apple II Cross Development Speedup](https://youtu.be/NvUNWmniIDA) demonstrates that very process on an Apple //e.
 
+Note: To transfer files in the opposite direction you may use [[HFS65]].
+
 ### Enhanced Apple //e
 
 The Apple //e version of Wget65 supports the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet card.

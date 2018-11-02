@@ -26,7 +26,7 @@ If you however want to use Tweet65 as is to post a tweet on [Twitter](https://tw
 * Click **Create Action**.
 * Click **Finish**.
 
-Now your _Applet_ is complete. But in order to be able to actually trigger it you need to know the 22 (or sometimes 21) char key that [IFTTT](https://ifttt.com/) generated for your maker webhook:
+Now your _Applet_ is complete. But in order to actually trigger it you need to know the 22 (or sometimes 21) char key that [IFTTT](https://ifttt.com/) generated for your maker webhook:
 
 * Click your account name in the upper right.
 * Click **Services**.

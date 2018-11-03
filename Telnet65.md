@@ -33,11 +33,11 @@ The four Apple //e cursor keys generate the same codes as the key combinations `
 
 The key combination `Open Apple`+`Q` quits the current Telnet session.
 
-### Atari
+### ATARI
 
-The Atari version of Telnet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
+The ATARI version of Telnet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
 
-The Atari system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
+The ATARI system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
 
 The key combination `OPTION`+`Q` quits the current Telnet session.
 

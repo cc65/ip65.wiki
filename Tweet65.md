@@ -50,4 +50,4 @@ Tweet65 presumes the Ethernet card to reside in slot 3. If however your Ethernet
 
 ### ATARI
 
-The ATARI version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.
+The ATARI version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart.

@@ -48,6 +48,6 @@ The file **TWEET65** is the actual program. It is intended to be run from BASIC.
 
 Tweet65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can create a file named **ETHERNET.SLOT**. Only the first byte of that file is relevant. This byte can either represent your Ethernet card slot as binary value (e.g. $04 for slot 4), as ASCII digit (e.g. $34 for slot 4) or as Apple TEXT digit (e.g. $B4 for slot 4).
 
-### Atari
+### ATARI
 
-The Atari version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.
+The ATARI version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.

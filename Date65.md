@@ -22,8 +22,8 @@ Date65 presumes the Ethernet card to reside in slot 3. If however your Ethernet 
 
 If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock (RTC) to be active. In that case it sets the current ProDOS date to the date displayed. It deliberately does **not** change the current ProDOS time from 0:00 as that would be inaccurate a minute later anyhow.
 
-### Atari
+### ATARI
 
-The Atari version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.
+The ATARI version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet interface.
 
 On [SpartaDOS X](http://spartadosx.com) 4.40 and higher Date65 sets the system time/date. This is especially useful with **JIFFY.SYS**.

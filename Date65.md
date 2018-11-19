@@ -26,4 +26,5 @@ If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock
 
 The ATARI version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart.
 
-On [SpartaDOS X](http://spartadosx.com) 4.40 and higher Date65 sets the system time/date. This is especially useful with **JIFFY.SYS**.
+The CC65 runtime functions for setting and getting the time only support [SpartaDOS X](http://spartadosx.com). So
+on [SpartaDOS X](http://spartadosx.com) 4.40 and higher Date65 can set the system time/date. This is especially useful if no realtime clock hardware is present. In this case typically **JIFFY.SYS** is used to handle date and time. **DATE65.COM** (the executable file) can be run on system startup on those system so that the current date and time doesn't have to be entered by the user.

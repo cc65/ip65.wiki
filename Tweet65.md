@@ -1,15 +1,17 @@
-Tweet65 triggers an [IFTTT](https://ifttt.com/) maker webhook which is supposed to be configured to post a tweet on [Twitter](https://twitter.com/).
+Tweet65 triggers an [If This Then That](https://ifttt.com/) maker webhook which is supposed to be configured to post a tweet on [Twitter](https://twitter.com/).
 
 It is currently available for the C64, the enhanced Apple //e and the Atari.
 
 Tweet65 doesn't support a static IP configuration so a DHCP server is obligatory.
 
-It is primarily an example for triggering an [IFTTT](https://ifttt.com/) maker webhook - which is really simple: Just call
+It is primarily an example for triggering an IFTTT maker webhook - which is really simple: Just call
 [ip65_init](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L44), then [dhcp_init](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L105) and finally [ifttt_trigger](https://github.com/cc65/ip65/blob/master/apps/ifttt.h#L15).
 
-If you however want to use Tweet65 as is to post a tweet on [Twitter](https://twitter.com/) then you need to set up an _Applet_ on [IFTTT](https://ifttt.com/) like this:
+Note: For receiving an IFTTT maker webhook you may read [[IFTTT]]. 
 
-* Create an [IFTTT](https://ifttt.com/) account and sign in.
+If you however want to use Tweet65 as is to post a tweet on [Twitter](https://twitter.com/) then you need to set up an _Applet_ on IFTTT like this:
+
+* Create an [If This Then That](https://ifttt.com/) account and sign in.
 * Choose **New Applet**.
 * Click **+this**.
 * Search for `webhooks`.
@@ -26,7 +28,7 @@ If you however want to use Tweet65 as is to post a tweet on [Twitter](https://tw
 * Click **Create Action**.
 * Click **Finish**.
 
-Now your _Applet_ is complete. But in order to actually trigger it you need to know the key that [IFTTT](https://ifttt.com/) generated for your maker webhook:
+Now your _Applet_ is complete. But in order to actually trigger it you need to know the key that IFTTT generated for your maker webhook:
 
 * Click your account name in the upper right.
 * Click **Services**.

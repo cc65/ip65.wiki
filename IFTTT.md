@@ -1,12 +1,12 @@
-[IFTTT](https://ifttt.com/) supports maker webhooks in both directions:
+The service [If This Then That](https://ifttt.com/) supports maker webhooks in both directions:
 
 ### Sending a web request to IFTTT
 
-This can be done via [url_download](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L311). It is demonstrated by [[Tweet65]], which contains the reusable [IFTTT](https://ifttt.com/)-specific wrapper [ifttt_trigger](https://github.com/cc65/ip65/blob/master/apps/ifttt.h#L15).
+This can be done via [url_download](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L311). It is demonstrated by [[Tweet65]], which contains the reusable IFTTT-specific wrapper [ifttt_trigger](https://github.com/cc65/ip65/blob/master/apps/ifttt.h#L15).
 
 ### Receiving a web request from IFTTT
 
-This can be done via [httpd_start](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L324). It requires to provide [IFTTT](https://ifttt.com/) with a URL that allows a TCP connection to be established from an [IFTTT](https://ifttt.com/) server to the machine running your IP65-based program. Doing so usually implies to use
+This can be done via [httpd_start](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L324). It requires to provide IFTTT with a URL that allows a TCP connection to be established from an IFTTT server to the machine running your IP65-based program. Doing so usually implies to use
 
 * [Dynamic DNS](https://en.wikipedia.org/wiki/Dynamic_DNS) to have a stable host name for the URL in question.
 * [Port forwarding](https://en.wikipedia.org/wiki/Port_forwarding) on your NAT router to forward incoming connections on a specific TCP port to the machine running your IP65-based program.
@@ -80,4 +80,4 @@ The program reacts on the five URLs
 * http://your.dynamic.dns:6502/fillscreen?color=blue
 * http://your.dynamic.dns:6502/fillscreen?color=white
 
-by - nomen est omen - filling the screen with that color. Depending on the [IFTTT](https://ifttt.com/) trigger used the actual color value can be an [IFTTT](https://ifttt.com/) _Ingredient_. The video [Control Your Apple II With Alexa](https://youtu.be/IO0twDOMDlQ) demonstrates that very process with the [Amazon Alexa](https://en.wikipedia.org/wiki/Amazon_Alexa) **Say a specific phrase** trigger that doesn't support _Ingredients_. Therefore the video required five individual [IFTTT](https://ifttt.com/) _Applets_.
+by - nomen est omen - filling the screen with that color. Depending on the IFTTT trigger used the actual color value can be an IFTTT _Ingredient_. The video [Control Your Apple II With Alexa](https://youtu.be/IO0twDOMDlQ) demonstrates that very process with the [Amazon Alexa](https://en.wikipedia.org/wiki/Amazon_Alexa) **Say a specific phrase** trigger that doesn't support _Ingredients_. Therefore the video required five individual IFTTT _Applets_.

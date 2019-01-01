@@ -80,4 +80,4 @@ The program reacts on the five URLs
 * http://your.dynamic.dns:6502/fillscreen?color=blue
 * http://your.dynamic.dns:6502/fillscreen?color=white
 
-by - nomen est omen - filling the screen with that color. Depending on the [IFTTT](https://ifttt.com/) trigger used the actual color value can be an [IFTTT](https://ifttt.com/) _ingredient_. The video [Control Your Apple II With Alexa]() demonstrates that very process with the [Amazon Alexa](https://en.wikipedia.org/wiki/Amazon_Alexa) **Say a specific phrase** trigger that doesn't support _ingredients_. Therefore the video required five individual [IFTTT](https://ifttt.com/) _applets_.
+by - nomen est omen - filling the screen with that color. Depending on the [IFTTT](https://ifttt.com/) trigger used the actual color value can be an [IFTTT](https://ifttt.com/) _ingredient_. The video [Control Your Apple II With Alexa](https://youtu.be/IO0twDOMDlQ) demonstrates that very process with the [Amazon Alexa](https://en.wikipedia.org/wiki/Amazon_Alexa) **Say a specific phrase** trigger that doesn't support _ingredients_. Therefore the video required five individual [IFTTT](https://ifttt.com/) _applets_.

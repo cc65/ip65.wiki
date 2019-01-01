@@ -4,7 +4,7 @@ It is currently available for the C64 and the enhanced Apple //e.
 
 HFS65 doesn't support a static IP configuration so a DHCP server is obligatory.
 
-It allows you transfer files from the machine running HFS65 to another computer. That computer doesn't need any special program, just a web browser.
+It allows you to transfer files from the machine running HFS65 to another computer. That computer doesn't need any special program, just a web browser.
 
 HFS65 prints on startup its IP address, e.g. `Starting server on 192.168.0.10`. Just enter that IP address in your web browser, e.g. `http://192.168.0.10/` and your are presented with a list of links representing your disk drives. Selecting any link allows you to navigate to any file present on the machine running HFS65 and download it to the computer running the web browser.
 

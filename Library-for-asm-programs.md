@@ -8,7 +8,6 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
   - C64
     - **c64rrnet.lib** - RR-Net (or clone) (default base addr: $de0x)
     - **c64eth64.lib** - ETH64 (default base addr: $de0x)
-    - **c64wiz811.lib** - WIZ811MJ (default base addr: $de0x)
     - **c64combo.lib** - RR-Net or ETH64 or WIZ811MJ (default base addr: $de0x)
 
   - Apple ][

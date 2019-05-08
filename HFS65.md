@@ -16,7 +16,7 @@ Note: To transfer files in the opposite direction you may use [[Wget65]].
 
 ### C64
 
-The C64 version of HFS65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts.
+The C64 version of HFS65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet devices.
 
 Direct file URLs take the form `http://<HFS65 IP Address>/<Device Number>/<File Name>`. So with HFS65 running on a mchine with the IP address _192.168.0.10_ the file _MYFILE_ on the disk drive with the device number _8_ has the URL `http://192.168.0.10/8/myfile`.
 

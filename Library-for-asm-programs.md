@@ -6,9 +6,9 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
 
 - The **driver** library, which is specific for the target system and the Ethernet hardware:
   - C64
-    - **c64rrnet.lib** - RR-Net (or clone) (default base addr: $de0x)
-    - **c64eth64.lib** - ETH64 (default base addr: $de0x)
-    - **c64combo.lib** - RR-Net or ETH64 or WIZ811MJ (default base addr: $de0x)
+    - **c64rrnet.lib** - RR-Net (or clone)
+    - **c64eth64.lib** - ETH64
+    - **c64combo.lib** - RR-Net or ETH64
 
   - Apple ][
     - **a2uther.lib** - Uthernet (default slot: #3)
@@ -17,10 +17,10 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
     - **a2combo.lib** - Uthernet or LANceGS or Uthernet II (default slot: #3)
 
   - ATARI 8-bit
-    - **atrdragon.lib** - Dragon Cart (default base addr: $d500)
+    - **atrdragon.lib** - Dragon Cart
 
   - VIC20
-    - **vic20rrnet.lib** - RR-Net (or clone) (default base addr: $980x)
+    - **vic20rrnet.lib** - RR-Net (or clone)
 
 There are no pre-built libraries for asm programs. The core libraries are built with `make` in the [ip65 directory](https://github.com/cc65/ip65/tree/master/ip65). The driver libraries are built with `make` in the [drivers directory](https://github.com/cc65/ip65/tree/master/drivers).
 

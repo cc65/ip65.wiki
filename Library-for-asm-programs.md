@@ -4,7 +4,7 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
   - **ip65.lib** - Minimal IP stack with UDP only
   - **ip65_tcp.lib** - Full featured TCP/IP stack
 
-- The **driver** library, which is specific for the target system and the Ethernet hardware:
+- The **driver** library, which is specific for the target system and the Ethernet device:
   - C64
     - **c64rrnet.lib** - RR-Net (or clone)
     - **c64eth64.lib** - ETH64
@@ -18,6 +18,8 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
 
   - ATARI 8-bit
     - **atrdragon.lib** - Dragon Cart
+    - **atrdracarys.lib** - Dracarys (default PBI device ID: #8)
+    - **atrcombo.lib** - Dragon Cart or Dracarys (default PBI device ID: #8) 
 
   - VIC20
     - **vic20rrnet.lib** - RR-Net (or clone)

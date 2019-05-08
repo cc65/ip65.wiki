@@ -15,7 +15,7 @@ fi
 
 ### C64
 
-The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts. It does **not** support a soft80 display.
+The C64 version of Telnet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet devices. It does **not** support a soft80 display.
 
 Telnet65 makes use of the C64 color capabilities in two ways. Please read the [CaTer Docu - ESC Sequences](https://www.opppf.de/Cater/doku.html#esc) section _Select Graphic Rendition (SGR)_ to understand them.
 
@@ -35,7 +35,7 @@ The key combination `Open Apple`+`Q` quits the current Telnet session.
 
 ### ATARI
 
-The ATARI version of Telnet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
+The ATARI version of Telnet65 supports the [Dragon Cart](https://www.atari8ethernet.com) and the [Dracarys](https://atariage.com/forums/topic/287376-preannouncement-dragon-cart-ii/) Ethernet devices. It uses a 40x24 screen layout and writes directly to screen memory. Therefore no 80 column displays (e.g. XEP80 or [VBXE](http://spiflash.org/node/10)) are supported.
 
 The ATARI system keyboard handler doesn't provide access to all potential control codes or special characters. Press `HELP` or `OPTION`+`H` to get help about entering those codes/characters.
 

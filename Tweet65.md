@@ -40,7 +40,7 @@ When you run Tweet65 for the first time it asks you for your _IFTTT webhook key_
 
 ### C64
 
-The C64 version of Tweet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts.
+The C64 version of Tweet65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet devices.
 
 ### Enhanced Apple //e
 
@@ -52,4 +52,4 @@ Tweet65 presumes the Ethernet card to reside in slot 3. If however your Ethernet
 
 ### ATARI
 
-The ATARI version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart.
+The ATARI version of Tweet65 supports the [Dragon Cart](https://www.atari8ethernet.com) and the [Dracarys](https://atariage.com/forums/topic/287376-preannouncement-dragon-cart-ii/) Ethernet devices.

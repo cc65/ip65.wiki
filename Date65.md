@@ -8,7 +8,7 @@ It shows the current time for the _CET (UTC +1)_ time zone. If you want to use D
 
 ### C64
 
-The C64 version of Date65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet carts.
+The C64 version of Date65 supports the [RR-Net](http://wiki.icomp.de/wiki/RR-Net) and the [ETH64](https://www.ide64.org/eth64.html) Ethernet devices.
 
 Date65 sets the CIA1 Time Of Day (TOD) clock to the time displayed.
 
@@ -24,7 +24,7 @@ If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock
 
 ### ATARI
 
-The ATARI version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) Ethernet cart.
+The ATARI version of Date65 supports the [Dragon Cart](https://www.atari8ethernet.com) and the [Dracarys](https://atariage.com/forums/topic/287376-preannouncement-dragon-cart-ii/) Ethernet devices.
 
 The CC65 runtime functions for setting and getting the time only support [SpartaDOS X](http://spartadosx.com). So
 on [SpartaDOS X](http://spartadosx.com) 4.40 and higher Date65 can set the system time/date. This is especially useful if no realtime clock hardware is present. In this case typically **JIFFY.SYS** is used to handle date and time. **DATE65.COM** (the executable file) can be run on system startup on those system so that the current date and time doesn't have to be entered by the user.

@@ -20,7 +20,7 @@ The file **DATE65** is the actual program. It is intended to be run from BASIC.S
 
 Date65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can create a file named **ETHERNET.SLOT**. Only the first byte of that file is relevant. This byte can either represent your Ethernet card slot as binary value (e.g. $04 for slot 4), as ASCII digit (e.g. $34 for slot 4) or as Apple TEXT digit (e.g. $B4 for slot 4).
 
-If Date65 finds the current ProDOS time to be 0:00 it assumes no real time clock (RTC) to be active. In that case it sets the current ProDOS date to the date displayed. It deliberately does **not** change the current ProDOS time from 0:00 as that would be inaccurate a minute later anyhow.
+If Date65 finds **no** realtime clock (RTC) to be active it sets the current ProDOS date to the date displayed. It deliberately does **not** change the current ProDOS time from 0:00 as that would be inaccurate a minute later anyhow.
 
 ### ATARI
 

@@ -2,11 +2,11 @@ The service [If This Then That](https://ifttt.com/) supports maker webhooks in b
 
 ### Sending a web request to IFTTT
 
-This can be done via [url_download](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L311). It is demonstrated by [[Tweet65]], which contains the reusable IFTTT-specific wrapper [ifttt_trigger](https://github.com/cc65/ip65/blob/master/apps/ifttt.h#L15).
+This can be done via [url_download](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L310). It is demonstrated by [[Tweet65]], which contains the reusable IFTTT-specific wrapper [ifttt_trigger](https://github.com/cc65/ip65/blob/master/apps/ifttt.h#L15).
 
 ### Receiving a web request from IFTTT
 
-This can be done via [httpd_start](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L324). It requires to provide IFTTT with a URL that allows a TCP connection to be established from an IFTTT server to the machine running your IP65-based program. Doing so usually implies to use
+This can be done via [httpd_start](https://github.com/cc65/ip65/blob/master/inc/ip65.h#L323). It requires to provide IFTTT with a URL that allows a TCP connection to be established from an IFTTT server to the machine running your IP65-based program. Doing so usually implies to use
 
 * [Dynamic DNS](https://en.wikipedia.org/wiki/Dynamic_DNS) to have a stable host name for the URL in question.
 * [Port forwarding](https://en.wikipedia.org/wiki/Port_forwarding) on your NAT router to forward incoming connections on a specific TCP port to the machine running your IP65-based program.

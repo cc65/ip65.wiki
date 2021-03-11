@@ -4,7 +4,7 @@ It is currently available for the C64, the enhanced Apple //e and the Atari.
 
 Date65 doesn't support a static IP configuration so a DHCP server is obligatory.
 
-It shows the current time for the _CET (UTC +1)_ time zone. If you want to use Date65 regularily you may want to adjust it to your local time zone. To do so you need to modify the Date65 [source code](https://github.com/cc65/ip65/blob/master/apps/date65.c#L1-L10) and rebuild the program - see the [Makefile](https://github.com/cc65/ip65/blob/master/apps/Makefile) for details. The same goes for connecting to an NTP server different from _pool.ntp.org_ or reducing the verbosity.
+It shows the current time for the _CST (UTC-06)_ time zone. If you want to use Date65 regularily you may want to adjust it to your local time zone. To do so you need to modify the file **DATE65.TZ**. That file consists of three characters: A `+` or `-` sign and two digits. The default file contains `-06`.
 
 ### C64
 
@@ -16,11 +16,11 @@ Date65 sets the CIA1 Time Of Day (TOD) clock to the time displayed.
 
 The Apple //e version of Date65 supports the [Uthernet](https://web.archive.org/web/20150323031638/http://a2retrosystems.com/products.htm), the [LANceGS](https://web.archive.org/web/20010331001718/http://lancegs.a2central.com:80/) and the [Uthernet II](http://www.a2retrosystems.com/products.htm) Ethernet cards.
 
-The file **DATE65** is the actual program. It is intended to be run from BASIC.SYSTEM and returns directly to BASIC. The file **DATE65.SYSTEM** is intended to be run from a ProDOS selector without the need for BASIC.SYSTEM and returns to the selector (after an additional key press).
+The file **DATE65** is intended to be run from BASIC.SYSTEM and returns directly to BASIC. The file **DATE65.SYSTEM** is intended to be run as part of the ProDOS system startup. To do so you need to place **DATE65.SYSTEM** before your usual .SYSTEM program (e.g. BASIC.SYSTEM) on the boot volume. On program exit **DATE65.SYSTEM** automatically runs the next .SYSTEM program on the boot volume.
 
 Date65 presumes the Ethernet card to reside in slot 3. If however your Ethernet card resides in a different slot you can create a file named **ETHERNET.SLOT**. Only the first byte of that file is relevant. This byte can either represent your Ethernet card slot as binary value (e.g. $04 for slot 4), as ASCII digit (e.g. $34 for slot 4) or as Apple TEXT digit (e.g. $B4 for slot 4).
 
-If Date65 finds **no** realtime clock (RTC) to be active it sets the current ProDOS date to the date displayed. It deliberately does **not** change the current ProDOS time from 0:00 as that would be inaccurate a minute later anyhow.
+If Date65 finds **no** realtime clock (RTC) to be active it sets the current ProDOS date to the date displayed. It deliberately does **not** change the current ProDOS time from 0:00 as that would be inaccurate a minute later anyhow. If Date65 **does** find a realtime clock (RTC) to be active it marks setting the the time as `Fail`.
 
 ### ATARI
 

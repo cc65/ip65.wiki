@@ -19,5 +19,5 @@ On the Apple II there are three supported Ethernet cards:
 - The [Uthernet II](https://a2retrosystems.com/products.htm) - emulated by [AppleWin](https://github.com/AppleWin/AppleWin)
 - The [LANceGS](https://web.archive.org/web/20010331001718/http://lancegs.a2central.com:80/)
 
-On the ATARI (XL) there are two supported Ethernet device:
+On the ATARI (XL) there is one supported Ethernet device:
 - The [Dragon Cart](https://www.atari8ethernet.com/) - emulated by [Altirra](http://www.virtualdub.org/altirra.html)

@@ -12,14 +12,12 @@ The TCP/IP library to be used by 6502 asm programmers using the [ca65](https://c
 
   - Apple ][
     - **a2uther.lib** - Uthernet (default slot: #3)
-    - **a2lancegs.lib** - LANceGS (default slot: #3)
     - **a2uther2.lib** - Uthernet II (default slot: #3)
-    - **a2combo.lib** - Uthernet or LANceGS or Uthernet II (default slot: #3)
+    - **a2lancegs.lib** - LANceGS (default slot: #3)
+    - **a2combo.lib** - Uthernet or Uthernet II or LANceGS (default slot: #3)
 
   - ATARI 8-bit
     - **atrdragon.lib** - Dragon Cart
-    - **atrdracarys.lib** - Dracarys (default PBI device ID: #8)
-    - **atrcombo.lib** - Dragon Cart or Dracarys (default PBI device ID: #8) 
 
   - VIC20
     - **vic20rrnet.lib** - RR-Net (or clone)

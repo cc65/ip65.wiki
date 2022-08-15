@@ -9,4 +9,4 @@
 #### [[Wget65]]
 <br>
 
-All ready-to-run TCP/IP programs are contained in the respective [target system .zip files](https://github.com/cc65/ip65/releases).
+All ready-to-run TCP/IP programs are contained in the respective [target system .zip files](https://github.com/cc65/ip65/releases/latest).

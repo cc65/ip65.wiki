@@ -10,7 +10,7 @@ The TCP/IP library to be used by C programmers using the [cc65](https://cc65.git
   - **ip65_atari.lib** - [atari](https://cc65.github.io/doc/atari.html#ss3.1)
   - **ip65_atarixl.lib** - [atarixl](https://cc65.github.io/doc/atari.html#ss3.2)
 
-All libraries for C programs are contained in the respective [target system .zip files](https://github.com/cc65/ip65/releases).
+All libraries for C programs are contained in the respective [target system .zip files](https://github.com/cc65/ip65/releases/latest).
 
 Make sure to first link the core library and then the driver library, otherwise there will be link errors.
 
